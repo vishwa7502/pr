@@ -1,0 +1,134 @@
+#EXTM3U name="SkyGo 100% Video-Verified (66 Channels)"
+
+#EXTINF:-1 tvg-name="Premier Sports 3" group-title="Sports",Premier Sports 3 (PSN 3)
+https://cdn.skygo.mn/live/disk1/PSN3/STRM-WkLE-2/PSN3.m3u8
+#EXTINF:-1 tvg-name="MNB Sport" group-title="Sports",MNB Sport (1080p)
+https://cdn.skygo.mn/live/disk1/MNBSport/HLSv5-FTA-1080p/MNBSport.m3u8
+#EXTINF:-1 tvg-name="Nsports" group-title="Sports",Nsports (1080p)
+https://cdn.skygo.mn/live/disk1/ONTV/HLSv5-FTA-1080p/ONTV.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Southeast Asia" group-title="Documentary & Science",Discovery Channel Southeast Asia
+https://cdn4.skygo.mn/live/disk1/SoutheastAsia/HLSv3-FTA/SoutheastAsia.m3u8
+#EXTINF:-1 tvg-name="Discovery Science Southeast Asia" group-title="Documentary & Science",Discovery Science Southeast Asia
+https://cdn4.skygo.mn/live/disk1/ScienceSoutheast/HLSv3-FTA/ScienceSoutheast.m3u8
+#EXTINF:-1 tvg-name="CGTN Documentary" group-title="Documentary & Science",CGTN Documentary
+https://cdn4.skygo.mn/live/disk1/CGTN_Doc/HLSv3-FTA/CGTN_Doc.m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="News & International",CNN
+https://cdn4.skygo.mn/live/disk1/CNNi/HLSv3-FTA/CNNi.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="News & International",Bloomberg
+https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8
+#EXTINF:-1 tvg-name="KBS World" group-title="News & International",KBS World
+https://cdn4.skygo.mn/live/disk1/KBSWorld/HLSv3-FTA/KBSWorld.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Kids & Cartoons",Cartoon Network
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-name="Cartoonito" group-title="Kids & Cartoons",Cartoonito
+https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-name="Moonbug" group-title="Kids & Cartoons",Moonbug
+https://cdn4.skygo.mn/live/disk1/Moonbug/HLSv3-FTA/Moonbug.m3u8
+#EXTINF:-1 tvg-name="Warner TV" group-title="Movies & Entertainment",Warner TV
+https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
+#EXTINF:-1 tvg-name="Trace Urban" group-title="Movies & Entertainment",Trace Urban
+https://cdn4.skygo.mn/live/disk1/Trace_Urban/HLSv3-FTA/Trace_Urban.m3u8
+#EXTINF:-1 tvg-name="Babes TV" group-title="Movies & Entertainment",Babes TV
+https://cdn4.skygo.mn/live/disk1/Babes/HLSv3-FTA/Babes.m3u8
+#EXTINF:-1 tvg-name="Dom Kino Premium" group-title="International & Russian",Dom Kino Premium
+https://cdn4.skygo.mn/live/disk1/DomPremium/HLSv3-FTA/DomPremium.m3u8
+#EXTINF:-1 tvg-name="OPT-1" group-title="International & Russian",OPT-1
+https://cdn4.skygo.mn/live/disk1/ORt/HLSv3-FTA/ORt.m3u8
+#EXTINF:-1 tvg-name="Russia RTR" group-title="International & Russian",Russia RTR
+https://cdn4.skygo.mn/live/disk1/Russia_RTR/HLSv3-FTA/Russia_RTR.m3u8
+#EXTINF:-1 tvg-name="HTB" group-title="International & Russian",HTB
+https://cdn4.skygo.mn/live/disk1/HTB/HLSv3-FTA/HTB.m3u8
+#EXTINF:-1 tvg-name="Rai Italia" group-title="International & Russian",Rai Italia
+https://cdn4.skygo.mn/live/disk1/Rai_Italia/HLSv3-FTA/Rai_Italia.m3u8
+#EXTINF:-1 tvg-name="CCTV 14" group-title="International & Russian",CCTV 14
+https://cdn4.skygo.mn/live/disk1/CCTV-14/HLSv3-FTA/CCTV-14.m3u8
+#EXTINF:-1 tvg-name="CCTV10" group-title="International & Russian",CCTV10
+https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+#EXTINF:-1 tvg-name="Channel 5" group-title="International & Russian",Channel 5
+https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
+#EXTINF:-1 tvg-name="O international" group-title="International & Russian",O international
+https://cdn4.skygo.mn/live/disk1/O_Int/HLSv3-FTA/O_Int.m3u8
+#EXTINF:-1 tvg-name="Өвөр монгол" group-title="International & Russian",Өвөр монгол
+https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-name="GTV" group-title="Mongolia TV",GTV (1080p)
+https://cdn.skygo.mn/live/disk1/GTV/HLSv5-FTA-1080p/GTV.m3u8
+#EXTINF:-1 tvg-name="Bantan TV" group-title="Mongolia TV",Bantan TV (1080p)
+https://cdn.skygo.mn/live/disk1/Popcorn/HLSv5-FTA-1080p/Popcorn.m3u8
+#EXTINF:-1 tvg-name="MNC TV" group-title="Mongolia TV",MNC TV (1080p)
+https://cdn.skygo.mn/live/disk1/MNCTV/HLSv5-FTA-1080p/MNCTV.m3u8
+#EXTINF:-1 tvg-name="Auto tV" group-title="Mongolia TV",Auto tV (1080p)
+https://cdn.skygo.mn/live/disk1/AutoTV/HLSv5-FTA-1080p/AutoTV.m3u8
+#EXTINF:-1 tvg-name="MN+" group-title="Mongolia TV",MN+ (1080p)
+https://cdn.skygo.mn/live/disk1/MNplus91/HLSv5-FTA-1080p/MNplus91.m3u8
+#EXTINF:-1 tvg-name="Luxe TV" group-title="Movies & Entertainment",Luxe TV (1080p)
+https://cdn.skygo.mn/live/disk1/LuxeTV/HLSv5-FTA-1080p/LuxeTV.m3u8
+#EXTINF:-1 tvg-name="Edu TV" group-title="Mongolia TV",Edu TV (1080p)
+https://cdn.skygo.mn/live/disk1/Education/HLSv5-FTA-1080p/Education.m3u8
+#EXTINF:-1 tvg-name="CNBC Mongolia" group-title="Mongolia TV",CNBC Mongolia (1080p)
+https://cdn.skygo.mn/live/disk1/CNBC/HLSv5-FTA-1080p/CNBC.m3u8
+#EXTINF:-1 tvg-name="MNB World" group-title="Mongolia TV",MNB World (1080p)
+https://cdn.skygo.mn/live/disk1/MNB_World/HLSv5-FTA-1080p/MNB_World.m3u8
+#EXTINF:-1 tvg-name="MNB Family" group-title="Mongolia TV",MNB Family (1080p)
+https://cdn.skygo.mn/live/disk1/MNB_Family/HLSv5-FTA-1080p/MNB_Family.m3u8
+#EXTINF:-1 tvg-name="Khugjim" group-title="Mongolia TV",Khugjim (1080p)
+https://cdn.skygo.mn/live/disk1/Khugjim/HLSv5-FTA-1080p/Khugjim.m3u8
+#EXTINF:-1 tvg-name="Ulzii TV" group-title="Mongolia TV",Ulzii TV (1080p)
+https://cdn.skygo.mn/live/disk1/UlziiTV/HLSv5-FTA-1080p/UlziiTV.m3u8
+#EXTINF:-1 tvg-name="Taliin Mongol" group-title="Mongolia TV",Taliin Mongol (1080p)
+https://cdn.skygo.mn/live/disk1/TMGLTV/HLSv5-FTA-1080p/TMGLTV.m3u8
+#EXTINF:-1 tvg-name="Bloomberg Mongolia" group-title="Mongolia TV",Bloomberg Mongolia (1080p)
+https://cdn.skygo.mn/live/disk1/BloombergMon/HLSv5-FTA-1080p/BloombergMon.m3u8
+#EXTINF:-1 tvg-name="Channel 11" group-title="Mongolia TV",Channel 11 (1080p)
+https://cdn.skygo.mn/live/disk1/Channel11/HLSv5-FTA-1080p/Channel11.m3u8
+#EXTINF:-1 tvg-name="TV7" group-title="Mongolia TV",TV7 (1080p)
+https://cdn.skygo.mn/live/disk1/TV7/HLSv5-FTA-1080p/TV7.m3u8
+#EXTINF:-1 tvg-name="Soyon Gegeeruulegch" group-title="Mongolia TV",Soyon Gegeeruulegch (1080p)
+https://cdn.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv5-FTA-1080p/SoyonGegeeruulegch.m3u8
+#EXTINF:-1 tvg-name="MongolTv+1" group-title="Mongolia TV",MongolTv+1 (1080p)
+https://cdn.skygo.mn/live/disk1/VolumePlus/HLSv5-FTA-1080p/VolumePlus.m3u8
+#EXTINF:-1 tvg-name="Promo Channel" group-title="Mongolia TV",Promo Channel (1080p)
+https://cdn.skygo.mn/live/disk1/Skymedia/HLSv5-FTA-1080p/Skymedia.m3u8
+#EXTINF:-1 tvg-name="MNB" group-title="Mongolia TV",MNB (1080p)
+https://cdn.skygo.mn/live/disk1/MNB/HLSv5-FTA-1080p/MNB.m3u8
+#EXTINF:-1 tvg-name="NTV" group-title="Mongolia TV",NTV (1080p)
+https://cdn.skygo.mn/live/disk1/NTVHD/HLSv5-FTA-1080p/NTVHD.m3u8
+#EXTINF:-1 tvg-name="UBS" group-title="Mongolia TV",UBS (1080p)
+https://cdn.skygo.mn/live/disk1/UBSHD/HLSv5-FTA-1080p/UBSHD.m3u8
+#EXTINF:-1 tvg-name="TV5" group-title="Mongolia TV",TV5 (1080p)
+https://cdn.skygo.mn/live/disk1/TV5HD/HLSv5-FTA-1080p/TV5HD.m3u8
+#EXTINF:-1 tvg-name="MN25" group-title="Mongolia TV",MN25 (1080p)
+https://cdn.skygo.mn/live/disk1/MN25/HLSv5-FTA-1080p/MN25.m3u8
+#EXTINF:-1 tvg-name="Central Television" group-title="Mongolia TV",Central Television (1080p)
+https://cdn.skygo.mn/live/disk1/Ekh_Oron/HLSv5-FTA-1080p/Ekh_Oron.m3u8
+#EXTINF:-1 tvg-name="Eagle" group-title="Mongolia TV",Eagle (1080p)
+https://cdn.skygo.mn/live/disk1/Eagle/HLSv5-FTA-1080p/Eagle.m3u8
+#EXTINF:-1 tvg-name="C1" group-title="Mongolia TV",C1 (1080p)
+https://cdn.skygo.mn/live/disk1/C1/HLSv5-FTA-1080p/C1.m3u8
+#EXTINF:-1 tvg-name="ETV HD" group-title="Mongolia TV",ETV HD (1080p)
+https://cdn.skygo.mn/live/disk1/ETV/HLSv5-FTA-1080p/ETV.m3u8
+#EXTINF:-1 tvg-name="TenGer" group-title="Mongolia TV",TenGer (1080p)
+https://cdn.skygo.mn/live/disk1/VTV/HLSv5-FTA-1080p/VTV.m3u8
+#EXTINF:-1 tvg-name="SBN" group-title="Mongolia TV",SBN (1080p)
+https://cdn.skygo.mn/live/disk1/SBN/HLSv5-FTA-1080p/SBN.m3u8
+#EXTINF:-1 tvg-name="TM" group-title="Mongolia TV",TM (1080p)
+https://cdn.skygo.mn/live/disk1/TM/HLSv5-FTA-1080p/TM.m3u8
+#EXTINF:-1 tvg-name="Malchin TV" group-title="Mongolia TV",Malchin TV (1080p)
+https://cdn.skygo.mn/live/disk1/Malchin/HLSv5-FTA-1080p/Malchin.m3u8
+#EXTINF:-1 tvg-name="TV9" group-title="Mongolia TV",TV9 (1080p)
+https://cdn.skygo.mn/live/disk1/TV9HD/HLSv5-FTA-1080p/TV9HD.m3u8
+#EXTINF:-1 tvg-name="Suld TV" group-title="Mongolia TV",Suld TV (1080p)
+https://cdn.skygo.mn/live/disk1/SuldTV/HLSv5-FTA-1080p/SuldTV.m3u8
+#EXTINF:-1 tvg-name="TV8" group-title="Mongolia TV",TV8 (1080p)
+https://cdn.skygo.mn/live/disk1/TV8HD/HLSv5-FTA-1080p/TV8HD.m3u8
+#EXTINF:-1 tvg-name="MNB2" group-title="Mongolia TV",MNB2 (1080p)
+https://cdn.skygo.mn/live/disk1/MNB2/HLSv5-FTA-1080p/MNB2.m3u8
+#EXTINF:-1 tvg-name="N Movies" group-title="Movies & Entertainment",N Movies (1080p)
+https://cdn.skygo.mn/live/disk1/N_Movies/HLSv5-FTA-1080p/N_Movies.m3u8
+#EXTINF:-1 tvg-name="Movie Box" group-title="Movies & Entertainment",Movie Box (1080p)
+https://cdn.skygo.mn/live/disk1/Moviebox/HLSv5-FTA-1080p/Moviebox.m3u8
+#EXTINF:-1 tvg-name="Dreambox" group-title="Mongolia TV",Dreambox (1080p)
+https://cdn.skygo.mn/live/disk1/Dreambox/HLSv5-FTA-1080p/Dreambox.m3u8
+#EXTINF:-1 tvg-name="Asian Box" group-title="Movies & Entertainment",Asian Box (1080p)
+https://cdn.skygo.mn/live/disk1/AsianBOX/HLSv5-FTA-1080p/AsianBOX.m3u8
+#EXTINF:-1 tvg-name="Parliament" group-title="Mongolia TV",Parliament (1080p)
+https://cdn.skygo.mn/live/disk1/Parlament/HLS-FTA/Parlament.m3u8
