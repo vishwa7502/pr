@@ -89,7 +89,7 @@ https://cdn.skygo.mn/live/disk1/VolumePlus/HLSv5-FTA-1080p/VolumePlus.m3u8
 #EXTINF:-1 tvg-name="Promo Channel" group-title="Mongolia TV",Promo Channel (1080p)
 https://cdn.skygo.mn/live/disk1/Skymedia/HLSv5-FTA-1080p/Skymedia.m3u8
 #EXTINF:-1 tvg-name="MNB" group-title="Mongolia TV",MNB (1080p)
-https://cdn.skygo.mn/live/disk1/MNB/HLSv5-FTA-1080p/MNB.m3u8
+https://livestream.cricbuzz.com/hls/live/20003854/MENA-SEA/11858/151228/master.m3u8?originpath=/linear/hls/pb/event/OznlhrNPRqaAcA0SCM_ulA/stream/87c923b2-f22f-4bc1-b588-736509ada36d:SIN/master.m3u8
 #EXTINF:-1 tvg-name="NTV" group-title="Mongolia TV",NTV (1080p)
 https://cdn.skygo.mn/live/disk1/NTVHD/HLSv5-FTA-1080p/NTVHD.m3u8
 #EXTINF:-1 tvg-name="UBS" group-title="Mongolia TV",UBS (1080p)
